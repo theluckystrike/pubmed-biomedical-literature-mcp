@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/pubmed-biomedical-literature-mcp",
   "title": "PubMed Biomedical Literature MCP",
   "description": "Live NCBI PubMed search, article summaries, full abstracts, related papers, and citation links.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/pubmed-biomedical-literature-mcp",
     "source": "github"
