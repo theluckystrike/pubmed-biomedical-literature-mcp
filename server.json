@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.theluckystrike/pubmed-biomedical-literature-mcp",
   "title": "PubMed Biomedical Literature MCP",
-  "description": "Live NCBI PubMed biomedical literature search, article summaries, abstracts, related papers, and citation links.",
+  "description": "Live NCBI PubMed search, article summaries, full abstracts, related papers, and citation links.",
   "version": "1.0.0",
   "repository": {
     "url": "https://github.com/theluckystrike/pubmed-biomedical-literature-mcp",
